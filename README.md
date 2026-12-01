@@ -314,7 +314,7 @@ HEMA is built with care by an open-source community dedicated to saving lives th
 <!-- CONTRIBUTORS-START -->
 <div align="center">
 
-[![Contributors Count](https://img.shields.io/badge/Contributors-3-E11D48?style=for-the-badge&logo=github&logoColor=white)](https://github.com/TheVicky1/Hema/graphs/contributors)
+[![Contributors Count](https://img.shields.io/badge/Contributors-9-E11D48?style=for-the-badge&logo=github&logoColor=white)](https://github.com/TheVicky1/Hema/graphs/contributors)
 
 <table>
   <tbody>
@@ -332,16 +332,54 @@ HEMA is built with care by an open-source community dedicated to saving lives th
         </a>
       </td>
       <td align="center">
+        <a href="https://github.com/biplabmahato">
+          <img src="https://avatars.githubusercontent.com/u/142665674?v=4&s=128" width="64px;" alt="@biplabmahato" style="border-radius: 50%;" /><br />
+          <sub><b>@biplabmahato</b></sub>
+        </a>
+      </td>
+      <td align="center">
+        <a href="https://github.com/mamoun123121314">
+          <img src="https://avatars.githubusercontent.com/u/208660173?v=4&s=128" width="64px;" alt="@mamoun123121314" style="border-radius: 50%;" /><br />
+          <sub><b>@mamoun123121314</b></sub>
+        </a>
+      </td>
+      <td align="center">
+        <a href="https://github.com/crisrocha24">
+          <img src="https://avatars.githubusercontent.com/u/226925984?v=4&s=128" width="64px;" alt="@crisrocha24" style="border-radius: 50%;" /><br />
+          <sub><b>@crisrocha24</b></sub>
+        </a>
+      </td>
+      <td align="center">
+        <a href="https://github.com/kalidatuna">
+          <img src="https://avatars.githubusercontent.com/u/216437718?v=4&s=128" width="64px;" alt="@kalidatuna" style="border-radius: 50%;" /><br />
+          <sub><b>@kalidatuna</b></sub>
+        </a>
+      </td>
+      <td align="center">
+        <a href="https://github.com/kashyapbhesdadia">
+          <img src="https://avatars.githubusercontent.com/u/342255432?v=4&s=128" width="64px;" alt="@kashyapbhesdadia" style="border-radius: 50%;" /><br />
+          <sub><b>@kashyapbhesdadia</b></sub>
+        </a>
+      </td>
+    </tr>
+    <tr>
+      <td align="center">
         <a href="https://github.com/RupeshMaster">
           <img src="https://avatars.githubusercontent.com/u/214674439?v=4&s=128" width="64px;" alt="@RupeshMaster" style="border-radius: 50%;" /><br />
           <sub><b>@RupeshMaster</b></sub>
+        </a>
+      </td>
+      <td align="center">
+        <a href="https://github.com/TariQMah">
+          <img src="https://avatars.githubusercontent.com/u/21140774?v=4&s=128" width="64px;" alt="@TariQMah" style="border-radius: 50%;" /><br />
+          <sub><b>@TariQMah</b></sub>
         </a>
       </td>
     </tr>
   </tbody>
 </table>
 
-*A huge thank you to all 3 active contributors who have helped build the HEMA platform!*
+*A huge thank you to all 9 active contributors who have helped build the HEMA platform!*
 
 </div>
 <!-- CONTRIBUTORS-END -->

@@ -50,15 +50,15 @@ jobs:
           git add README.md CONTRIBUTORS.md
           git commit -m "chore(docs): auto-sync active contributors [skip ci]"
 
-          if git push origin HEAD:main; then
+          if git push origin HEAD:main 2>/dev/null; then
             echo "Successfully pushed updated contributors directly to main."
           else
-            echo "Direct push to main blocked by branch protection; opening auto-sync PR..."
-            BRANCH="chore/sync-contributors-${GITHUB_RUN_NUMBER}"
-            git push origin HEAD:"$BRANCH"
+            echo "Direct push to main blocked by branch protection; pushing to chore/sync-contributors..."
+            BRANCH="chore/sync-contributors"
+            git push -f origin HEAD:"$BRANCH"
             gh pr create \
               --title "chore(docs): auto-sync active contributors" \
               --body "Automatically updates the active contributors gallery in \`README.md\` and \`CONTRIBUTORS.md\`." \
               --base main \
-              --head "$BRANCH"
+              --head "$BRANCH" || echo "Branch updated at $BRANCH. Enable 'Allow GitHub Actions to create and approve pull requests' in Settings -> Actions -> General to auto-open PRs."
           fi
