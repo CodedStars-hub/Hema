@@ -300,13 +300,42 @@ HEMA is free, open-source humanitarian software built by developers who believe 
 
 HEMA is built with care by an open-source community dedicated to saving lives through high-craft software engineering.
 
+<!-- CONTRIBUTORS-START -->
 <div align="center">
 
-[![Contributors Count](https://img.shields.io/github/contributors/TheVicky1/Hema?style=for-the-badge&color=E11D48)](https://github.com/TheVicky1/Hema/graphs/contributors)
+[![Contributors Count](https://img.shields.io/badge/Contributors-3-E11D48?style=for-the-badge&logo=github&logoColor=white)](https://github.com/TheVicky1/Hema/graphs/contributors)
 
-[![HEMA Contributors](https://contrib.rocks/image?repo=TheVicky1/Hema)](https://github.com/TheVicky1/Hema/graphs/contributors)
+<table>
+  <tbody>
+    <tr>
+      <td align="center">
+        <a href="https://github.com/TheVicky1">
+          <img src="https://avatars.githubusercontent.com/u/224829651?v=4&s=128" width="64px;" alt="@TheVicky1" style="border-radius: 50%;" /><br />
+          <sub><b>@TheVicky1</b></sub>
+        </a>
+      </td>
+      <td align="center">
+        <a href="https://github.com/katyayni241">
+          <img src="https://avatars.githubusercontent.com/u/178149719?v=4&s=128" width="64px;" alt="@katyayni241" style="border-radius: 50%;" /><br />
+          <sub><b>@katyayni241</b></sub>
+        </a>
+      </td>
+      <td align="center">
+        <a href="https://github.com/RupeshMaster">
+          <img src="https://avatars.githubusercontent.com/u/214674439?v=4&s=128" width="64px;" alt="@RupeshMaster" style="border-radius: 50%;" /><br />
+          <sub><b>@RupeshMaster</b></sub>
+        </a>
+      </td>
+    </tr>
+  </tbody>
+</table>
 
-*A huge thank you to all lifesavers and open-source developers who have contributed to the HEMA platform!*
+*A huge thank you to all 3 active contributors who have helped build the HEMA platform!*
+
+</div>
+<!-- CONTRIBUTORS-END -->
+
+<div align="center">
 
 👉 [**View all contributors on GitHub**](https://github.com/TheVicky1/Hema/graphs/contributors) • [**Contributors Hall of Fame**](CONTRIBUTORS.md)
 

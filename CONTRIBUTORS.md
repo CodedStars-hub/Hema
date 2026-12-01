@@ -16,11 +16,42 @@ Every contribution - whether writing code, fixing documentation, improving acces
 
 The badge and avatar gallery below fetch live data automatically from GitHub whenever a contribution is merged into the repository:
 
+<!-- CONTRIBUTORS-START -->
 <div align="center">
 
-[![Contributors Count](https://img.shields.io/github/contributors/TheVicky1/Hema?style=for-the-badge&color=E11D48)](https://github.com/TheVicky1/Hema/graphs/contributors)
+[![Contributors Count](https://img.shields.io/badge/Contributors-3-E11D48?style=for-the-badge&logo=github&logoColor=white)](https://github.com/TheVicky1/Hema/graphs/contributors)
 
-[![HEMA Contributors](https://contrib.rocks/image?repo=TheVicky1/Hema)](https://github.com/TheVicky1/Hema/graphs/contributors)
+<table>
+  <tbody>
+    <tr>
+      <td align="center">
+        <a href="https://github.com/TheVicky1">
+          <img src="https://avatars.githubusercontent.com/u/224829651?v=4&s=128" width="64px;" alt="@TheVicky1" style="border-radius: 50%;" /><br />
+          <sub><b>@TheVicky1</b></sub>
+        </a>
+      </td>
+      <td align="center">
+        <a href="https://github.com/katyayni241">
+          <img src="https://avatars.githubusercontent.com/u/178149719?v=4&s=128" width="64px;" alt="@katyayni241" style="border-radius: 50%;" /><br />
+          <sub><b>@katyayni241</b></sub>
+        </a>
+      </td>
+      <td align="center">
+        <a href="https://github.com/RupeshMaster">
+          <img src="https://avatars.githubusercontent.com/u/214674439?v=4&s=128" width="64px;" alt="@RupeshMaster" style="border-radius: 50%;" /><br />
+          <sub><b>@RupeshMaster</b></sub>
+        </a>
+      </td>
+    </tr>
+  </tbody>
+</table>
+
+*A huge thank you to all 3 active contributors who have helped build the HEMA platform!*
+
+</div>
+<!-- CONTRIBUTORS-END -->
+
+<div align="center">
 
 👉 [**View full interactive contributor graph on GitHub**](https://github.com/TheVicky1/Hema/graphs/contributors)
 
@@ -34,6 +65,9 @@ As community pull requests are reviewed, accepted, and merged into HEMA, contrib
 
 ### 💻 Core Engineering & Directory Features
 - **@katyayni241** ([@katyayni241](https://github.com/katyayni241)) ([#55](https://github.com/TheVicky1/Hema/pull/55)) - *Implemented accessible city search clear button with automatic keyboard focus restoration*
+
+### 📚 Documentation & Community Onboarding
+- **@RupeshMaster** ([@RupeshMaster](https://github.com/RupeshMaster)) ([#78](https://github.com/TheVicky1/Hema/pull/78)) - *Fixed broken Contributors Hall of Fame relative link in docs/CONTRIBUTING-BEGINNERS.md*
 
 ### 🎨 Brand Identity, Visual Assets & Design System
 - **Vicky Patel** ([@TheVicky1](https://github.com/TheVicky1)) ([#32](https://github.com/TheVicky1/Hema/pull/32)) - *Engineered clean crimson vector logo, transparent brand identity assets, and tokenized dual-theme system*

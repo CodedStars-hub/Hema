@@ -1,0 +1,64 @@
+name: Sync Contributors
+
+on:
+  push:
+    branches: [main]
+    paths-ignore:
+      - 'README.md'
+      - 'CONTRIBUTORS.md'
+  pull_request:
+    types: [closed]
+    branches: [main]
+  workflow_dispatch:
+
+permissions:
+  contents: write
+  pull-requests: write
+
+jobs:
+  sync-contributors:
+    if: github.event_name != 'pull_request' || github.event.pull_request.merged == true
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+
+      - name: Set up Node.js 20.x
+        uses: actions/setup-node@v4
+        with:
+          node-version: '20.x'
+
+      - name: Sync active contributors in README.md and CONTRIBUTORS.md
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: node scripts/sync-contributors.mjs
+
+      - name: Commit and push updated contributors list
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          if git diff --quiet README.md CONTRIBUTORS.md; then
+            echo "Contributors list is already up to date."
+            exit 0
+          fi
+
+          git config user.name "github-actions[bot]"
+          git config user.email "github-actions[bot]@users.noreply.github.com"
+          git add README.md CONTRIBUTORS.md
+          git commit -m "chore(docs): auto-sync active contributors [skip ci]"
+
+          if git push origin HEAD:main; then
+            echo "Successfully pushed updated contributors directly to main."
+          else
+            echo "Direct push to main blocked by branch protection; opening auto-sync PR..."
+            BRANCH="chore/sync-contributors-${GITHUB_RUN_NUMBER}"
+            git push origin HEAD:"$BRANCH"
+            gh pr create \
+              --title "chore(docs): auto-sync active contributors" \
+              --body "Automatically updates the active contributors gallery in \`README.md\` and \`CONTRIBUTORS.md\`." \
+              --base main \
+              --head "$BRANCH"
+          fi
