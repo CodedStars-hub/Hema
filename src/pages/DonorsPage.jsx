@@ -23,6 +23,11 @@ export default function DonorsPage() {
   const [showAvailOnly, setShowAvailOnly] = useState(false);
   const [selectedDonor, setSelectedDonor] = useState(null);
   const searchInputRef = useRef(null);
+  const modalOpenRef = useRef(false);
+
+  useEffect(() => {
+    modalOpenRef.current = selectedDonor !== null;
+  }, [selectedDonor]);
 
   useEffect(() => {
     try {
@@ -43,6 +48,21 @@ export default function DonorsPage() {
     setSearchCity("");
     setShowAvailOnly(false);
   };
+
+  // "/" jumps to the city search, but never while typing or while the donor dialog is open.
+  useEffect(() => {
+    const handleKeyDown = (event) => {
+      if (event.key !== "/") return;
+      // Keep keyboard focus inside the aria-modal dialog while a donor is selected.
+      if (modalOpenRef.current) return;
+      const tag = document.activeElement?.tagName;
+      if (tag === "INPUT" || tag === "TEXTAREA" || document.activeElement?.isContentEditable) return;
+      event.preventDefault();
+      searchInputRef.current?.focus();
+    };
+    document.addEventListener("keydown", handleKeyDown);
+    return () => document.removeEventListener("keydown", handleKeyDown);
+  }, []);
 
   return (
     <div className="page-wrapper">
