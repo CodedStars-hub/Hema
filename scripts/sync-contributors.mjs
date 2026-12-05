@@ -59,7 +59,7 @@ async function fetchAllContributors() {
 
 function buildContributorsBlock(contributors) {
   const count = contributors.length;
-  const cols = 7;
+  const cols = 4;
   const rows = [];
 
   for (let i = 0; i < contributors.length; i += cols) {
@@ -135,3 +135,4 @@ run().catch((err) => {
   console.error(err);
   process.exit(1);
 });
+

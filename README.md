@@ -343,6 +343,8 @@ HEMA is built with care by an open-source community dedicated to saving lives th
           <sub><b>@kashyapbhesdadia</b></sub>
         </a>
       </td>
+    </tr>
+    <tr>
       <td align="center">
         <a href="https://github.com/biplabmahato">
           <img src="https://avatars.githubusercontent.com/u/142665674?v=4&s=128" width="64px;" alt="@biplabmahato" style="border-radius: 50%;" /><br />
@@ -361,14 +363,14 @@ HEMA is built with care by an open-source community dedicated to saving lives th
           <sub><b>@kalidatuna</b></sub>
         </a>
       </td>
-    </tr>
-    <tr>
       <td align="center">
         <a href="https://github.com/RupeshMaster">
           <img src="https://avatars.githubusercontent.com/u/214674439?v=4&s=128" width="64px;" alt="@RupeshMaster" style="border-radius: 50%;" /><br />
           <sub><b>@RupeshMaster</b></sub>
         </a>
       </td>
+    </tr>
+    <tr>
       <td align="center">
         <a href="https://github.com/TariQMah">
           <img src="https://avatars.githubusercontent.com/u/21140774?v=4&s=128" width="64px;" alt="@TariQMah" style="border-radius: 50%;" /><br />
